@@ -1,0 +1,161 @@
+@font-face {
+    font-family: 'Istok web';
+    src: url(fonts/IstokWeb-Regular.ttf);
+}
+@font-face {
+    font-family: 'Istok web';
+    src: url(fonts/IstokWeb-Bold.ttf);
+    font-weight: 700;
+}
+@font-face {
+    font-family: 'poppins';
+    src: url(fonts/Poppins-Regular.ttf);
+    font-weight: 200; 
+}
+
+@font-face {
+    font-family: 'poppins';
+    src: url(fonts/Poppins-Bold.ttf);
+    font-weight: 700; 
+}
+
+:root {
+    --primary-color: #013456;
+    --accent-color: #FAD405;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 81px;
+    max-width: 1157px;
+    margin: 0 auto;
+    font-family: 'istok web';
+}
+
+.header_title{
+    display: flex;
+    align-items: center;
+    margin: 0;
+}
+
+.header span {
+    font-weight: 700;
+    font-size: 40px;
+    margin-right: 10px;
+    color: var(--primary-color);
+}
+
+.header .plane-ico{
+    color: var(--accent-color);
+}
+.header .menu-ico,
+.header .close-ico{
+    display: none;
+}
+.header_navbar{
+    display: flex;
+    align-items: center;
+    height: 52px;
+ 
+}
+
+.header_navbar a {
+    text-decoration: none;
+    margin-left: 19px;
+    font-family: 'istok web regular';
+    font-size: 36px;
+    color: var(--primary-color);
+   
+}
+
+.wrapper {
+    display: flex;
+}
+
+.wrapper aside {
+    width: 50px;
+    margin-top: 46px;
+    position: relative;
+}
+
+.book_circle{
+    width: 785px;
+    height: 785px;
+    background-color: var(--accent-color);
+    border-radius: 50%;
+    position : absolute;
+    left: -84px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.book{
+    height: 785px;
+    margin-bottom: 55px;
+}
+
+main{
+    width: 50%;
+    margin-left: 50%;
+    margin-top: 91px;
+    text-wrap: wrap;
+    max-width: 556px;
+}
+
+main h1{
+
+    font-family: 'poppins bold';
+    font-size: 48px;
+    line-height: auto;
+    color: var(--primary-color);
+    text-shadow: x-offset y-offset blur-radius color;
+    margin-top: 0;
+    margin-bottom: 14px;
+    user-select: none;
+
+}
+
+main p{
+       
+    font-family: 'poppins extralight';
+    font-size: 20px;
+    font-weight: 200;
+    color: var(--primary-color);
+    text-wrap: wrap;
+    margin-bottom: 50px;
+}
+
+.buttons{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.buttons button{
+    border: none;
+    border-radius: 50px;
+}
+
+.buttons_buy_now{
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    font-family: 'poppins bold';
+    font-size: 32px;
+    font-weight: 700;
+    padding: 16px 47px;
+    cursor: pointer; /* Shows hand symbol */
+    transition: background 0.2s, color 0.2s;
+}
+
+.buttons_read_more{
+     background-color: var(--primary-color);
+     color: #FFFFFF;
+     font-family: 'poppins bold';
+     font-size: 32px;
+     font-weight: 700;
+     padding: 16px 47px;
+    cursor: pointer; /* Shows hand symbol */
+    transition: background 0.2s, color 0.2s;
+}
